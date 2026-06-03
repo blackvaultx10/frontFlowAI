@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.front/settings.json
+*.log

@@ -1,0 +1,14 @@
+{
+  "phase": "plan",
+  "requirementImages": [],
+  "relatedFiles": [],
+  "changedFiles": [],
+  "consoleErrors": [
+    "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8000/customer\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8000/customer\", waiting until \"networkidle\"\u001b[22m\n"
+  ],
+  "updatedAt": "2026-06-03T02:38:46.302Z",
+  "browserUrl": "http://localhost:8000/customer",
+  "requirementFile": "C:\\Users\\xuyilin\\AppData\\Local\\Temp\\frontflowai-spec-6hN3d9\\spec.md",
+  "targetBlock": "客户管理",
+  "projectType": "# 项目画像\n\n根目录：D:\\littelexu\\frontFlowAI\n摘要：未识别框架；TypeScript\n包管理器：npm\n语言：TypeScript\n框架：未识别\n构建工具：未识别\nUI 库：未识别\n状态管理：未识别\n请求/数据：未识别\n测试工具：package script:test\n业务信号：frontFlowAI 项目规则、frontFlowAI 项目技能\n\n## 关键目录\n页面目录：未发现\n组件目录：未发现\n接口目录：src/request\n路由目录：未发现\n权限目录：未发现\n样式目录：未发现"
+}

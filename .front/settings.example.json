@@ -1,0 +1,22 @@
+{
+  "provider": "kimi-code-anthropic",
+  "apiKey": "replace-with-your-kimi-code-api-key",
+  "baseURL": "https://api.kimi.com/coding/",
+  "model": "kimi-for-coding",
+  "ragEnabled": false,
+  "embeddingApiKey": "replace-with-your-embedding-api-key",
+  "embeddingBaseURL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "embeddingModel": "text-embedding-v4",
+  "mcpServer": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--headless=true"
+      ],
+      "env": {}
+    }
+  }
+}
